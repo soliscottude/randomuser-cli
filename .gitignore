@@ -1,0 +1,4 @@
+app.log
+outputs/
+__pycache__/
+*.pyc
